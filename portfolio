@@ -1,0 +1,955 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Amna Shahid Cheema - Senior Technical Content Engineer, AI/ML Curriculum Architect, and Published Researcher based in Islamabad, Pakistan.">
+    <meta name="keywords" content="Amna Cheema, Technical Content Engineer, AI Curriculum, Machine Learning, NUST, Software Engineering, Educative">
+    <meta name="author" content="Amna Shahid Cheema">
+    <title>Amna Shahid Cheema | Technical Content Engineer & AI Researcher</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1a1a2e;
+            --secondary: #16213e;
+            --accent: #0f3460;
+            --highlight: #e94560;
+            --text: #f8f9fa;
+            --text-muted: #adb5bd;
+            --text-dark: #212529;
+            --bg: #ffffff;
+            --bg-alt: #f8f9fa;
+            --border: #dee2e6;
+            --success: #28a745;
+            --warning: #ffc107;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background: var(--bg);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 50%, var(--accent) 100%);
+            color: var(--text);
+            padding: 4rem 2rem 3rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(233,69,96,0.1) 0%, transparent 70%);
+            animation: pulse 8s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 0.5; }
+            50% { transform: scale(1.1); opacity: 0.8; }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(233,69,96,0.2);
+            border: 1px solid var(--highlight);
+            color: var(--highlight);
+            padding: 0.4rem 1rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            margin-bottom: 1.5rem;
+            letter-spacing: 0.5px;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.5px;
+        }
+
+        .hero-title {
+            font-size: 1.25rem;
+            color: var(--text-muted);
+            font-weight: 300;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-location {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 2rem;
+        }
+
+        .hero-contact {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .contact-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.6rem 1.2rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+        }
+
+        .contact-btn.primary {
+            background: var(--highlight);
+            color: white;
+        }
+
+        .contact-btn.primary:hover {
+            background: #d63d56;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(233,69,96,0.3);
+        }
+
+        .contact-btn.secondary {
+            background: rgba(255,255,255,0.1);
+            color: var(--text);
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .contact-btn.secondary:hover {
+            background: rgba(255,255,255,0.2);
+            transform: translateY(-2px);
+        }
+
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+            margin-top: 1rem;
+        }
+
+        .stat {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--highlight);
+            font-family: 'JetBrains Mono', monospace;
+        }
+
+        .stat-label {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Main Content */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        section {
+            padding: 3rem 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        section:last-child {
+            border-bottom: none;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        h2 .icon {
+            font-size: 1.3rem;
+        }
+
+        /* About */
+        .about-text {
+            font-size: 1.05rem;
+            line-height: 1.8;
+            color: var(--text-dark);
+        }
+
+        .about-text strong {
+            color: var(--accent);
+        }
+
+        .highlight-box {
+            background: var(--bg-alt);
+            border-left: 4px solid var(--highlight);
+            padding: 1.5rem;
+            margin-top: 1.5rem;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .highlight-box p {
+            font-style: italic;
+            color: var(--text-dark);
+        }
+
+        /* Skills */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .skill-category {
+            background: var(--bg-alt);
+            padding: 1.5rem;
+            border-radius: 12px;
+            border: 1px solid var(--border);
+        }
+
+        .skill-category h3 {
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--accent);
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .skill-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .skill-tag {
+            background: white;
+            border: 1px solid var(--border);
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: var(--text-dark);
+        }
+
+        .skill-tag.highlight {
+            background: var(--highlight);
+            color: white;
+            border-color: var(--highlight);
+        }
+
+        /* Experience */
+        .experience-item {
+            margin-bottom: 2rem;
+            padding-left: 1.5rem;
+            border-left: 3px solid var(--border);
+            position: relative;
+        }
+
+        .experience-item::before {
+            content: '';
+            position: absolute;
+            left: -6px;
+            top: 0;
+            width: 10px;
+            height: 10px;
+            background: var(--highlight);
+            border-radius: 50%;
+        }
+
+        .experience-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .exp-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .exp-title {
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: var(--primary);
+        }
+
+        .exp-org {
+            color: var(--accent);
+            font-weight: 500;
+        }
+
+        .exp-date {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        .exp-bullets {
+            list-style: none;
+            margin-top: 0.5rem;
+        }
+
+        .exp-bullets li {
+            padding: 0.3rem 0;
+            padding-left: 1.2rem;
+            position: relative;
+            font-size: 0.95rem;
+            color: var(--text-dark);
+        }
+
+        .exp-bullets li::before {
+            content: '▸';
+            position: absolute;
+            left: 0;
+            color: var(--highlight);
+            font-weight: bold;
+        }
+
+        /* Publications */
+        .publication-card {
+            background: var(--bg-alt);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .pub-badge {
+            display: inline-block;
+            background: var(--success);
+            color: white;
+            padding: 0.2rem 0.6rem;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            margin-bottom: 0.5rem;
+        }
+
+        .pub-title {
+            font-weight: 700;
+            font-size: 1.05rem;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .pub-meta {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .pub-link {
+            color: var(--highlight);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.9rem;
+        }
+
+        .pub-link:hover {
+            text-decoration: underline;
+        }
+
+        /* Education */
+        .edu-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            padding: 1rem 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .edu-item:last-child {
+            border-bottom: none;
+        }
+
+        .edu-degree {
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        .edu-school {
+            color: var(--accent);
+            font-weight: 500;
+        }
+
+        .edu-honor {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--highlight), #ff6b6b);
+            color: white;
+            padding: 0.2rem 0.6rem;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            margin-top: 0.3rem;
+        }
+
+        .edu-date {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            text-align: right;
+        }
+
+        /* Awards */
+        .awards-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1rem;
+        }
+
+        .award-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.8rem;
+            background: var(--bg-alt);
+            padding: 1rem;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+        }
+
+        .award-icon {
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+
+        .award-text {
+            font-size: 0.95rem;
+            color: var(--text-dark);
+        }
+
+        /* Contact CTA */
+        .cta-section {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: var(--text);
+            padding: 3rem 2rem;
+            text-align: center;
+            margin-top: 2rem;
+        }
+
+        .cta-section h2 {
+            color: var(--text);
+            justify-content: center;
+        }
+
+        .cta-text {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            max-width: 600px;
+            margin: 0 auto 2rem;
+        }
+
+        .cta-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+        }
+
+        .cta-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.8rem 1.5rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .cta-btn.email {
+            background: var(--highlight);
+            color: white;
+        }
+
+        .cta-btn.email:hover {
+            background: #d63d56;
+            transform: translateY(-2px);
+        }
+
+        .cta-btn.secondary {
+            background: rgba(255,255,255,0.1);
+            color: var(--text);
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .cta-btn.secondary:hover {
+            background: rgba(255,255,255,0.2);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            background: var(--bg-alt);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero-title {
+                font-size: 1rem;
+            }
+
+            .hero-stats {
+                gap: 1rem;
+            }
+
+            .stat-number {
+                font-size: 1.4rem;
+            }
+
+            .exp-header {
+                flex-direction: column;
+            }
+
+            .edu-item {
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+
+            .edu-date {
+                text-align: left;
+            }
+        }
+
+        /* Print styles */
+        @media print {
+            .hero {
+                background: white !important;
+                color: black !important;
+                padding: 2rem 1rem;
+            }
+
+            .hero-badge, .contact-btn.secondary {
+                border: 1px solid #333;
+                color: #333;
+            }
+
+            .contact-btn.primary {
+                background: #333;
+                color: white;
+            }
+
+            .cta-section {
+                background: white !important;
+                color: black !important;
+                border: 2px solid #333;
+            }
+
+            .cta-section h2 {
+                color: black !important;
+            }
+
+            .cta-text {
+                color: #333 !important;
+            }
+
+            section {
+                break-inside: avoid;
+            }
+        }
+    </style>
+<base target="_blank">
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">🚀 Open to Opportunities</div>
+            <h1>Amna Shahid Cheema</h1>
+            <p class="hero-title">Senior Technical Content Engineer | AI/ML Curriculum Architect & Published Researcher</p>
+
+            <div class="hero-location">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                Islamabad, Pakistan
+            </div>
+
+            <div class="hero-contact">
+                <a href="mailto:cheemaa707@gmail.com" class="contact-btn primary">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                        <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                    cheemaa707@gmail.com
+                </a>
+                <a href="tel:+923345435853" class="contact-btn secondary">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                    +92 334 5435853
+                </a>
+                <a href="https://www.researchgate.net/profile/Amna-Cheema-3" target="_blank" class="contact-btn secondary">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                        <polyline points="15,3 21,3 21,9"></polyline>
+                        <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                    ResearchGate
+                </a>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat">
+                    <div class="stat-number">200+</div>
+                    <div class="stat-label">Students Taught</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">300+</div>
+                    <div class="stat-label">Submissions Reviewed</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">Q2</div>
+                    <div class="stat-label">Journal Publication</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">4+</div>
+                    <div class="stat-label">Years Experience</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <h2><span class="icon">👩‍💻</span> About Me</h2>
+            <div class="about-text">
+                <p>
+                    I am a <strong>research-oriented Software Engineer and Gold Medalist</strong> specializing in the intersection of 
+                    <strong>Large Language Models (LLMs) and Software Engineering</strong>. With 4+ years of experience in curriculum design, 
+                    technical content creation, and research, I bridge the gap between cutting-edge AI research and practical, 
+                    learner-friendly educational content.
+                </p>
+                <p style="margin-top: 1rem;">
+                    My recent publication in <strong>Applied Intelligence (Q2, IF: 3.6)</strong> on GPT-2 optimization demonstrates my ability 
+                    to translate complex technical research into rigorous, peer-reviewed work. At NUST, I architect 
+                    <strong>Agentic AI workflows</strong> and <strong>transformer optimization</strong> techniques, while my teaching roles at 
+                    Abasyn University have honed my ability to explain complicated topics simply and elegantly to engineering audiences.
+                </p>
+                <div class="highlight-box">
+                    <p>
+                        "I believe the best technical content doesn't just explain <em>how</em> — it illuminates <em>why</em>. 
+                        My goal is to create learning experiences that empower developers to not only use AI tools, 
+                        but to understand, optimize, and innovate upon them."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <div class="container">
+            <h2><span class="icon">🛠️</span> Skills & Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Content & Pedagogy</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag highlight">Curriculum Design</span>
+                        <span class="skill-tag highlight">Technical Writing</span>
+                        <span class="skill-tag">Interactive Assignments</span>
+                        <span class="skill-tag">Peer Review</span>
+                        <span class="skill-tag">Code Review</span>
+                        <span class="skill-tag">Active Learning</span>
+                        <span class="skill-tag">Mentorship</span>
+                        <span class="skill-tag">LaTeX</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>AI / ML / NLP</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag highlight">Large Language Models</span>
+                        <span class="skill-tag highlight">Transformer Architectures</span>
+                        <span class="skill-tag">Agentic AI</span>
+                        <span class="skill-tag">Mechanistic Interpretability</span>
+                        <span class="skill-tag">Automated Program Repair</span>
+                        <span class="skill-tag">RAG Systems</span>
+                        <span class="skill-tag">Adversarial Robustness</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Programming & Tools</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag highlight">Python</span>
+                        <span class="skill-tag">C++</span>
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">HTML/CSS</span>
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">Docker</span>
+                        <span class="skill-tag">JIRA</span>
+                        <span class="skill-tag">Jupyter</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>ML Frameworks</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag highlight">PyTorch</span>
+                        <span class="skill-tag">TensorFlow</span>
+                        <span class="skill-tag">Hugging Face</span>
+                        <span class="skill-tag">Scikit-learn</span>
+                        <span class="skill-tag">LangChain</span>
+                        <span class="skill-tag">Vector Databases</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience">
+        <div class="container">
+            <h2><span class="icon">💼</span> Professional Experience</h2>
+
+            <div class="experience-item">
+                <div class="exp-header">
+                    <div>
+                        <div class="exp-title">Lecturer – Software Engineering</div>
+                        <div class="exp-org">Abasyn University, Islamabad</div>
+                    </div>
+                    <div class="exp-date">2023 – 2025</div>
+                </div>
+                <ul class="exp-bullets">
+                    <li>Designed and delivered comprehensive curriculum on Software Engineering, AI/ML fundamentals, and programming languages (Python, C++, Java, SQL) to <strong>200+ undergraduate students</strong></li>
+                    <li>Created <strong>interactive, hands-on programming assignments</strong> and capstone projects; improved student practical competency scores by <strong>30%</strong></li>
+                    <li>Served on <strong>curriculum review committees</strong> auditing courses for technical accuracy and pedagogical effectiveness</li>
+                    <li>Mentored <strong>50+ students</strong> through individual capstone projects with structured feedback on code quality and architecture</li>
+                    <li>Introduced active learning: peer code reviews, collaborative debugging, and flipped classroom models</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <div class="exp-header">
+                    <div>
+                        <div class="exp-title">Research Assistant</div>
+                        <div class="exp-org">NUST (MCS), Islamabad</div>
+                    </div>
+                    <div class="exp-date">2025 – Present</div>
+                </div>
+                <ul class="exp-bullets">
+                    <li>Architect and document <strong>Agentic AI workflows</strong> and transformer optimization techniques for practical implementation</li>
+                    <li>Conduct rigorous <strong>peer review</strong> of research publications ensuring technical accuracy and reproducibility</li>
+                    <li>Monitor emerging developments in LLM architectures (GPT, LLaMA, Claude) and mechanistic interpretability</li>
+                    <li>Develop hands-on programming frameworks for automated program repair with reproducible codebases and documentation</li>
+                    <li>Translate AI prototypes into <strong>structured technical modules, tutorials, and knowledge-base articles</strong></li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <div class="exp-header">
+                    <div>
+                        <div class="exp-title">Agile Project Manager</div>
+                        <div class="exp-org">Hubble42 Inc, Canada (Remote)</div>
+                    </div>
+                    <div class="exp-date">2020 – 2022</div>
+                </div>
+                <ul class="exp-bullets">
+                    <li>Led cross-functional teams delivering software solutions; managed sprint planning, backlog grooming, and QA</li>
+                    <li>Standardized <strong>technical documentation practices</strong> and code-review workflows across distributed teams</li>
+                    <li>Presented sprint outcomes and technical roadmaps to <strong>diverse stakeholders</strong>—executives, engineers, and clients</li>
+                    <li>Mentored junior developers through structured onboarding and technical training sessions</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <div class="exp-header">
+                    <div>
+                        <div class="exp-title">Teaching Assistant</div>
+                        <div class="exp-org">NUST (MCS), Islamabad</div>
+                    </div>
+                    <div class="exp-date">2022 – 2023</div>
+                </div>
+                <ul class="exp-bullets">
+                    <li>Prepared lectures, quizzes, and <strong>hands-on programming assignments</strong> for software engineering courses</li>
+                    <li>Evaluated <strong>300+ student submissions</strong> with detailed feedback on code correctness and efficiency</li>
+                    <li>Facilitated one-on-one mentorship explaining complex concepts in accessible, learner-centered language</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Publications Section -->
+    <section id="publications">
+        <div class="container">
+            <h2><span class="icon">📚</span> Publications</h2>
+
+            <div class="publication-card">
+                <div class="pub-badge">Peer-Reviewed</div>
+                <div class="pub-title">EGPT-SPE: Story point effort estimation using improved GPT-2 by removing inefficient attention heads</div>
+                <div class="pub-meta">
+                    <strong>Applied Intelligence</strong> (Q2 Journal, Impact Factor: 3.6) · 2025<br>
+                    Cheema, A., Arif, F., ul Haq, Q.M., Sohail, M., & Iqbal, A.
+                </div>
+                <p style="margin-top: 0.5rem; font-size: 0.9rem; color: var(--text-muted);">
+                    Demonstrates systematic attention head pruning in GPT-2 for domain-specific efficiency, 
+                    combining deep technical rigor with clear experimental methodology.
+                </p>
+                <a href="https://www.researchgate.net/profile/Amna-Cheema-3" target="_blank" class="pub-link">
+                    View on ResearchGate →
+                </a>
+            </div>
+
+            <div class="publication-card">
+                <div class="pub-badge" style="background: var(--warning); color: var(--text-dark);">Peer-Reviewed</div>
+                <div class="pub-title">MedPal: A technological cure for people with Parkinson's disease and Alzheimer's disorder</div>
+                <div class="pub-meta">
+                    <strong>International Journal of Computer Science and Network</strong> (Q3) · 2019<br>
+                    Cheema, A., Rafiq, M., Hussain, I., Latif, S., & Naqi, S.A.-E.-A.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education">
+        <div class="container">
+            <h2><span class="icon">🎓</span> Education</h2>
+
+            <div class="edu-item">
+                <div>
+                    <div class="edu-degree">M.S. Software Engineering</div>
+                    <div class="edu-school">National University of Science and Technology (NUST), Islamabad</div>
+                    <span class="edu-honor">Merit-Based Scholarship</span>
+                </div>
+                <div class="edu-date">2021 – 2023</div>
+            </div>
+
+            <div class="edu-item">
+                <div>
+                    <div class="edu-degree">B.S. Software Engineering</div>
+                    <div class="edu-school">University of Lahore</div>
+                    <span class="edu-honor">🏆 Gold Medalist – First Position</span>
+                </div>
+                <div class="edu-date">2016 – 2020</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Awards Section -->
+    <section id="awards">
+        <div class="container">
+            <h2><span class="icon">🏆</span> Awards & Recognition</h2>
+            <div class="awards-list">
+                <div class="award-item">
+                    <span class="award-icon">🎓</span>
+                    <span class="award-text">Fellowship Holder in Doctoral Program, MCS NUST</span>
+                </div>
+                <div class="award-item">
+                    <span class="award-icon">🏅</span>
+                    <span class="award-text">Gold Medalist – First Position in Bachelor's Program</span>
+                </div>
+                <div class="award-item">
+                    <span class="award-icon">💰</span>
+                    <span class="award-text">Merit-Based Scholarship Recipient – Master's Program</span>
+                </div>
+                <div class="award-item">
+                    <span class="award-icon">🚀</span>
+                    <span class="award-text">Top Ten Project Recognized for Entrepreneur Funding</span>
+                </div>
+                <div class="award-item">
+                    <span class="award-icon">👩‍🏫</span>
+                    <span class="award-text">Evaluator and Progress Monitor for Final Year Projects</span>
+                </div>
+                <div class="award-item">
+                    <span class="award-icon">👥</span>
+                    <span class="award-text">Mentor and Advisor to Undergraduate Students</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section class="cta-section">
+        <div class="container">
+            <h2><span class="icon">🤝</span> Let's Connect</h2>
+            <p class="cta-text">
+                I'm currently open to Senior Technical Content Engineer roles, AI/ML curriculum positions, 
+                and research-to-education bridge opportunities. If you're building the future of technical 
+                education, I'd love to hear from you.
+            </p>
+            <div class="cta-buttons">
+                <a href="mailto:cheemaa707@gmail.com" class="cta-btn email">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                        <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                    Send Email
+                </a>
+                <a href="tel:+923345435853" class="cta-btn secondary">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                    Call +92 334 5435853
+                </a>
+                <a href="https://www.researchgate.net/profile/Amna-Cheema-3" target="_blank" class="cta-btn secondary">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                        <polyline points="15,3 21,3 21,9"></polyline>
+                        <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                    ResearchGate
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Amna Shahid Cheema. Built with care for technical audiences.</p>
+        <p style="margin-top: 0.5rem; font-size: 0.8rem;">
+            Last updated: May 2026 · Islamabad, Pakistan
+        </p>
+    </footer>
+
+</body>
+</html>
